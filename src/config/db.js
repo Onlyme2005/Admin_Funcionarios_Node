@@ -3,7 +3,7 @@ import { Sequelize } from 'sequelize';
 const db = new Sequelize(
   'gestion_funcionarios', // Nombre de tu base de datos
   'root',                 // Tu usuario
-  'Bris',   // Pon aquí tu contraseña de Workbench
+  'Bris',          // Tu contraseña
     {
         host: 'localhost',
         dialect: 'mysql',
